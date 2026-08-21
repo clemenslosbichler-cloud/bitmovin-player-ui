@@ -40,7 +40,7 @@ export class MetadataLabel extends Label<MetadataLabelConfig> {
     this.config = this.mergeConfig(
       config,
       {
-        cssClasses: ['label-metadata', 'label-metadata-' + MetadataLabelContent[config.content].toLowerCase()],
+        cssClasses: ['label-metadata', 'label-metadata--' + MetadataLabelContent[config.content].toLowerCase()],
       } as MetadataLabelConfig,
       this.config,
     );

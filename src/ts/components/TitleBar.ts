@@ -31,17 +31,17 @@ export class TitleBar extends Container<TitleBarConfig> {
     this.config = this.mergeConfig(
       config,
       {
-        cssClass: 'ui-titlebar',
+        cssClass: 'ui-title-bar',
         hidden: true,
         keepHiddenWithoutMetadata: false,
         components: [
           new Container({
             components: [new MetadataLabel({ content: MetadataLabelContent.Title })],
-            cssClasses: ['titlebar-row'],
+            cssClasses: ['title-bar-row'],
           }),
           new Container({
             components: [new MetadataLabel({ content: MetadataLabelContent.Description })],
-            cssClasses: ['titlebar-row'],
+            cssClasses: ['title-bar-row'],
           }),
         ],
       },

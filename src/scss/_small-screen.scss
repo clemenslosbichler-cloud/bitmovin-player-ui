@@ -36,7 +36,7 @@
     }
   }
 
-  .#{$prefix}-ui-titlebar {
+  .#{$prefix}-ui-title-bar {
     // Adjust title bar padding for small screens to better align text with button elements
     $titlebar-padding: 1em;
     padding: safe-area-max($titlebar-padding, top) safe-area-max($titlebar-padding, right) $titlebar-padding

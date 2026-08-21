@@ -89,14 +89,14 @@
 
   &.#{$prefix}-player-state-idle {
     .#{$prefix}-ui-controlbar,
-    .#{$prefix}-ui-titlebar,
+    .#{$prefix}-ui-title-bar,
     .#{$prefix}-ui-hugeplaybacktogglebutton {
       display: none;
     }
   }
 
   &.#{$prefix}-player-state-finished {
-    .#{$prefix}-ui-titlebar,
+    .#{$prefix}-ui-title-bar,
     .#{$prefix}-ui-controlbar,
     .#{$prefix}-ui-hugeplaybacktogglebutton,
     .#{$prefix}-ui-smallcenteredplaybacktogglebutton {
@@ -130,7 +130,7 @@
   &.#{$prefix}-layout-max-width-400,
   &.#{$prefix}-layout-max-width-600 {
     // Hide the description in ultra tiny players to not clog the UI too much
-    .#{$prefix}-ui-titlebar .#{$prefix}-label-metadata-description {
+    .#{$prefix}-ui-title-bar .#{$prefix}-label-metadata--description {
       display: none;
     }
 
