@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Title bar CSS class names now follow the component names: `ui-titlebar` is `ui-title-bar`, `ui-titlebar-top`/`ui-titlebar-bottom` are `ui-title-bar-top`/`ui-title-bar-bottom`, and `titlebar-row` is `title-bar-row`.
+- The metadata label variants now use BEM modifiers: `label-metadata-title` is `label-metadata--title` and `label-metadata-description` is `label-metadata--description`.
+
 ## [4.20.0] - 2026-08-13
 
 ### Added

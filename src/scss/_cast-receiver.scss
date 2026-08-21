@@ -20,7 +20,7 @@
       width: auto;
     }
 
-    .#{$prefix}-ui-titlebar {
+    .#{$prefix}-ui-title-bar {
       @extend %box;
 
       left: $overscan-margin;
@@ -74,7 +74,7 @@
     .#{$prefix}-seekbar-bufferlevel,
     .#{$prefix}-seekbar-playbackposition,
     .#{$prefix}-ui-buffering-overlay,
-    .#{$prefix}-ui-titlebar,
+    .#{$prefix}-ui-title-bar,
     .#{$prefix}-ui-controlbar,
     .#{$prefix}-ui-subtitle-overlay {
       transition: none;

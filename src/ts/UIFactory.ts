@@ -388,7 +388,7 @@ export namespace UIFactory {
             components: [
               new Container({
                 components: [new AdMessageLabel()],
-                cssClasses: ['ui-titlebar-top'],
+                cssClasses: ['ui-title-bar-top'],
               }),
             ],
             keepHiddenWithoutMetadata: true,
@@ -464,7 +464,7 @@ export namespace UIFactory {
                   new AirPlayToggleButton(),
                   new VRToggleButton(),
                 ],
-                cssClasses: ['titlebar-row'],
+                cssClasses: ['title-bar-row'],
               }),
             ],
           }),
@@ -519,7 +519,7 @@ export namespace UIFactory {
             components: [
               new Container({
                 components: [new AdMessageLabel()],
-                cssClasses: ['ui-titlebar-top'],
+                cssClasses: ['ui-title-bar-top'],
               }),
             ],
             keepHiddenWithoutMetadata: true,
@@ -600,11 +600,11 @@ export namespace UIFactory {
         components: [
           new Container({
             components: [new MetadataLabel({ content: MetadataLabelContent.Title })],
-            cssClasses: ['ui-titlebar-top'],
+            cssClasses: ['ui-title-bar-top'],
           }),
           new Container({
             components: [new MetadataLabel({ content: MetadataLabelContent.Description })],
-            cssClasses: ['ui-titlebar-bottom'],
+            cssClasses: ['ui-title-bar-bottom'],
           }),
         ],
       });
@@ -711,7 +711,7 @@ export namespace UIFactory {
             components: [
               new Container({
                 components: [new AdMessageLabel()],
-                cssClasses: ['ui-titlebar-top'],
+                cssClasses: ['ui-title-bar-top'],
               }),
             ],
             keepHiddenWithoutMetadata: true,
