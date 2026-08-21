@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- `MetadataLabelConfig.followInbandMetadata` (default `true`): the title and description labels in the title bar now follow in-band metadata (ID3 `TIT2`/`TIT3` frames on HLS, `emsg` boxes on DASH) so live channels can announce the currently playing item without reloading the source.
+
 ## [4.20.0] - 2026-08-13
 
 ### Added
